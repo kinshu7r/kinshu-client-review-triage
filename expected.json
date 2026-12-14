@@ -1,0 +1,21 @@
+{
+  "revisions": [
+    {
+      "second": 1,
+      "asset": "title",
+      "instructions": [
+        "Correct street name"
+      ],
+      "review_required": false
+    },
+    {
+      "second": 8,
+      "asset": "music",
+      "instructions": [
+        "Lower music",
+        "Raise music"
+      ],
+      "review_required": true
+    }
+  ]
+}

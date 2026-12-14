@@ -1,0 +1,24 @@
+{
+  "notes": [
+    {
+      "second": 8,
+      "asset": "music",
+      "instruction": "Lower music"
+    },
+    {
+      "second": 8,
+      "asset": "music",
+      "instruction": "lower  music"
+    },
+    {
+      "second": 8,
+      "asset": "music",
+      "instruction": "Raise music"
+    },
+    {
+      "second": 1,
+      "asset": "title",
+      "instruction": "Correct street name"
+    }
+  ]
+}
